@@ -117,9 +117,6 @@
 
     <h2>Welcome, {{ request.user.username }}</h2>
 
-
-    <!-- SUMMARY CARDS -->
-
     <div class="cards">
 
         <div class="card">
@@ -139,9 +136,6 @@
 
     </div>
 
-
-    <!-- ADD / EDIT FORM -->
-
     <div class="form-box">
 
         {% if editing %}
@@ -155,7 +149,7 @@
 
             {% csrf_token %}
 
-            {{ form.as_p }}
+            {{ form }}
 
             <button type="submit">
                 {% if editing %}
@@ -173,8 +167,6 @@
 
     </div>
 
-
-    <!-- TRANSACTION LIST -->
 
     <div class="table-box">
 
