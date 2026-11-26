@@ -6,7 +6,7 @@ from .models import Transaction
 from .forms import Transactionform
 
 
-# REGISTER
+
 def register(request):
     if request.method == 'POST':
         username = request.POST.get('username', '')
