@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Profile</title>
+</head>
+
+<body>
+
+    <h1>My Profile</h1>
+
+    <h3>Username: {{ request.user.username }}</h3>
+
+    <h3>Email: {{ request.user.email }}</h3>
+
+    <hr>
+
+    <h2>Financial Summary</h2>
+
+    <p>Total Income: ₹ {{ income }}</p>
+
+    <p>Total Expenses: ₹ {{ expense }}</p>
+
+    <p>Available Balance: ₹ {{ balance }}</p>
+
+    <p>Total Transactions: {{ count }}</p>
+
+    <a href="{% url 'dashboard' %}">Dashboard</a>
+
+</body>
+</html>
